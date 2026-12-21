@@ -212,7 +212,7 @@ Recommends: (cockpit-packagekit if (dnf or zypper))
 %if 0%{?suse_version} == 0
 Recommends: (dnf5daemon-server if dnf5)
 %endif
-Recommends: (cockpit-firewalld if firewalld)
+Suggests: (cockpit-firewalld if firewalld)
 
 %if 0%{?rhel} == 0
 Recommends: (cockpit-networkmanager if NetworkManager)
